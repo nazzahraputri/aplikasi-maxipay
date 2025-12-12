@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "689528631798",
+    "project_id": "maxipay-app-f2043",
+    "storage_bucket": "maxipay-app-f2043.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689528631798:android:71c7b8f62054b971d557d7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1maxipay_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnuAnHfokNc8YL-ed3pMD0gsm6t6pGDds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689528631798:android:0ab52a4eafae7c0ed557d7",
+        "android_client_info": {
+          "package_name": "com.example.maxipay_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnuAnHfokNc8YL-ed3pMD0gsm6t6pGDds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
